@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Muhammed Shammas</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f3f4f6;
+      color: #1f2937;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    header img {
+      width: 200px;
+      height: auto;
+      border-radius: 20px;
+      margin-bottom: 1rem;
+      border: 4px solid #ffffff22;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: white;
+      padding: 1.8rem;
+      margin-bottom: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    section h2 {
+      color: #1e3c72;
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      border-left: 4px solid #2a5298;
+      padding-left: 10px;
+    }
+
+    ul {
+      margin-left: 1rem;
+      padding-left: 1rem;
+    }
+
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #374151;
+      background: #f0f4f8;
+      padding: 1rem;
+      border-left: 4px solid #2a5298;
+      margin-top: 1rem;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #2a5298;
+      color: white;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-right: 10px;
+      color: #1e3c72;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2a5298;
+      color: white;
+      padding: 0.5rem 1rem;
+      margin-top: 1rem;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #1e3c72;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      header img {
+        width: 100%;
+        max-width: 300px;
+      }
+
+      section {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://i.imgur.com/KZUZdj1.jpg" alt="Dr. Muhammed Shammas"/>
+    <h1>Dr. Muhammed Shammas</h1>
+    <p>Doctor at VHS Arimbra | Islamic Scholar | From Puthanathani</p>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I'm <strong>Dr. Muhammed Shammas</strong>, a passionate doctor at <strong>VHS Arimbra</strong>, originally from <strong>Puthanathani</strong>. With a deep interest in both science and spirituality, I strive to heal the body while nurturing the soul.
+      </p>
+    </section>
+
+    <section>
+      <h2>My Work</h2>
+      <p>
+        At VHS Arimbra, I provide compassionate medical care rooted in knowledge and integrity. I believe healthcare is not just about treating illness, but also building trust, comfort, and hope.
+      </p>
+      <div class="quote">
+        “The best among you are those who bring greatest benefit to others.” — Prophet Muhammad ﷺ
+      </div>
+    </section>
+
+    <section>
+      <h2>Islamic Scholarship</h2>
+      <p>
+        As an Islamic scholar, I actively engage in:
+        <ul>
+          <li>Giving Jum'ah Khutbahs & community lectures</li>
+          <li>Teaching Quran, Hadith, and Fiqh</li>
+          <li>Advising youth on spiritual development</li>
+        </ul>
+        Balancing faith and modern life is at the core of my mission.
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Me</h2>
+      <p>
+        📞 <strong>Phone:</strong> <a href="tel:+917510313538">+91 75103 13538</a><br/>
+        📷 <strong>Instagram:</strong> 
+        <a href="https://www.instagram.com/sham_mas7x?igsh=aWY1OTA2Z2M3ejNx" target="_blank">@sham_mas7x</a><br/>
+        📍 <strong>Location:</strong> Puthanathani, Kerala, India
+      </p>
+      <a class="btn" href="https://www.instagram.com/sham_mas7x?igsh=aWY1OTA2Z2M3ejNx" target="_blank">Message Me on Instagram</a>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Dr. Muhammed Shammas. Made with sincerity and style.
+  </footer>
+
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
